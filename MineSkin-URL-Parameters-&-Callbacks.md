@@ -25,3 +25,5 @@ If the `generateCallback` parameter is set, the user will be redirected to that 
 The link below redirects to MineSkin with the skin image from `https://crafatar.com/skins/bcd2033c63ec4bf88aca680b22461340` and then redirects to `https://inventivetalent.org/skinTest/<ID here>`
 
 https://mineskin.org/?generateUrl=https:%2F%2Fcrafatar.com%2Fskins%2Fbcd2033c63ec4bf88aca680b22461340&generateCallback=https:%2F%2Finventivetalent.org%2FskinTest%2F:id
+
+**Note:** The page you end up on doesn't actually have any content, it's just a proof-of-concept for the ID in the url
