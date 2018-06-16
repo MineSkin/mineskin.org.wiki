@@ -9,6 +9,6 @@ You can easily add & manage your accounts using the [Account Manager](https://mi
 * ~~(optionally: change your account's email, if you don't want to share it)~~
 * ~~[Generate](https://lastpass.com/generatepassword.php) another random string and use it as the answer to all three of your security questions~~
 
-~~* Finally, visit the [MineSkin Account Manager](https://mineskin.org/account) and follow the instructions there.~~
+* ~~Finally, visit the [MineSkin Account Manager](https://mineskin.org/account) and follow the instructions there.~~
 
 ~~**Note:** You should still be able to use your account as usual, you'll only have to deal with it having some weird skins ;)~~
